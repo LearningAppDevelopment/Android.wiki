@@ -1,10 +1,8 @@
 Welcome to LearningAppDevelopment (Android wiki!)
 ##  Course Books
 
-* [HTML and CSS - Jon Duckett]( https://www.dropbox.com/s/bwnqmm4d0lhi2w2/Wiley.HTML.and.CSS.Oct.2011.pdf?dl=0)
+* [Git Essentials](https://www.dropbox.com/s/huvu5csu2kqnmun/Git%20Essentials.pdf?dl=0)
 
-* [A Smarter Way to Learn JavaScript - Mark Myers](https://www.dropbox.com/s/piq2piqrwbo80y0/Smarter%20way%20to%20learn%20Javascript.pdf?dl=0)
+* [Java A Beginners Guide(Sixth Edition)](https://www.dropbox.com/s/dnsvsmgnpu2wad4/Java%20A%20Beginners%20Guide.pdf?dl=0)
 
-* [Git Essentials] (https://www.dropbox.com/s/j5p79h9s2w2t7vw/Git%20Essentials.pdf?dl=0)
-
-* [Joy of Bootstrap] (https://www.dropbox.com/s/i7ki23fibiilsua/Joy%20of%20Bootstrap.pdf?dl=0)
+* [Android Programming, The Big Nerd Ranch Guide (2nd Edition) ]( https://www.dropbox.com/s/xioztmwebomz5a6/Android%20Programming%2C%20The%20Big%20Nerd%20Ranch%20Guide%20%282nd%20Edition%29%20.pdf?dl=0)
