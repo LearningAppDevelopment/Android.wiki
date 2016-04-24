@@ -10,12 +10,16 @@ Welcome to LearningAppDevelopment (Android wiki!)
 * [Lean Startup material](https://www.dropbox.com/s/48u8fpn7ghi18r4/Operation%20Bader%20Partnership.rar?dl=0)
 
 ##  Below are the links for Git additional topics
-https://guides.github.com/features/mastering-markdown/
-http://stackoverflow.com/…/difference-between-fork-and-bran…
-http://stackoverflow.com/…/git-branch-fork-fetch-merge-reba…
-https://git-scm.com/book/en/v2/Git-Branching-Rebasing
-http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches…
 
+https://guides.github.com/features/mastering-markdown/
+
+http://stackoverflow.com/…/difference-between-fork-and-bran…
+
+http://stackoverflow.com/…/git-branch-fork-fetch-merge-reba…
+
+https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+
+http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches…
 
 ##  Git Assignments
 
