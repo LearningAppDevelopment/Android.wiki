@@ -15,8 +15,7 @@ Welcome to LearningAppDevelopment (Android wiki!)
 
 * [Lab 3 ](https://www.dropbox.com/s/7ltw2mkyb2krmtr/lab3.rtf?dl=0)
 
-* [Lab 4 ](https://www.dropbox.com/s/cbfirg0i1a8j1rf/Lab2.rtf?dl=0)
+* [Lab 4 ](https://www.dropbox.com/s/bzcezu6y609rxnp/lab4.rtf?dl=0)
 
-* [Lab 5 ](https://www.dropbox.com/s/cbfirg0i1a8j1rf/Lab2.rtf?dl=0)
+* [Lab 5 ](https://www.dropbox.com/s/vnczf0q2wnosm3h/lab5.rtf?dl=0)
 
-* [Lab 6 ](https://www.dropbox.com/s/cbfirg0i1a8j1rf/Lab2.rtf?dl=0)
