@@ -13,13 +13,13 @@ Welcome to LearningAppDevelopment (Android wiki!)
 
 https://guides.github.com/features/mastering-markdown/
 
-http://stackoverflow.com/…/difference-between-fork-and-bran…
+http://stackoverflow.com/questions/5009600/difference-between-fork-and-branch-on-github
 
-http://stackoverflow.com/…/git-branch-fork-fetch-merge-reba…
+http://stackoverflow.com/questions/3329943/git-branch-fork-fetch-merge-rebase-and-clone-what-are-the-differences
 
 https://git-scm.com/book/en/v2/Git-Branching-Rebasing
 
-http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches…
+https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches
 
 ##  Git Assignments
 
