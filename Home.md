@@ -35,3 +35,7 @@ https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches
 
 ##  Android Assignments
 * [Lab (5-June-2016)](https://www.dropbox.com/s/5ipee4d39v18ln5/Android_Assignment_6_June_2016.docx?dl=0)
+
+* [Lab (12-June-2016)](https://www.dropbox.com/s/o6fp18a2czznwdk/Android_Assignment_12_June_2016.docx?dl=0)
+
+* [Lab (19-June-2016)](https://www.dropbox.com/s/1octv5wzdgkes43/Android_Assignment_19_June_2016.docx?dl=0)
