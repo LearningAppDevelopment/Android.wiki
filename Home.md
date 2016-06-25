@@ -40,6 +40,6 @@ https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches
 
 * [Lab (19-June-2016)](https://www.dropbox.com/s/1octv5wzdgkes43/Android_Assignment_19_June_2016.docx?dl=0)
 
-* [Lab (19-June-2016)](https://www.dropbox.com/s/oicblpm97rhore7/Android_Assignment_26_June_2016.docx?dl=0)
+* [Lab (26-June-2016)](https://www.dropbox.com/s/oicblpm97rhore7/Android_Assignment_26_June_2016.docx?dl=0)
 
 
