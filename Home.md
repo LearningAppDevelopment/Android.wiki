@@ -42,4 +42,10 @@ https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches
 
 * [Lab (26-June-2016)](https://www.dropbox.com/s/oicblpm97rhore7/Android_Assignment_26_June_2016.docx?dl=0)
 
+* [Lab (28-August-2016) Java_Classes_Objects](https://www.dropbox.com/s/qcn7vll1u8npuex/Java_Classes_Objects_Assignments_28_Aug_2016.docx?dl=0)
+
+* [Lab (18-September-2016) overloading_overridding](https://www.dropbox.com/s/evf20btogzvs58p/assignment_overloading_18-Sep-2016.docx?dl=0)
+
+* [Lab (25-September-2016)Inheritance, Abstract Class](https://www.dropbox.com/s/rsod82h9o1s1pmv/25_Sep_2016_java_Assignment_Inheritance_abstract%20class.docx?dl=0)
+
 
